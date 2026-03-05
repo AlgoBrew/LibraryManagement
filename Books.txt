@@ -1,0 +1,22 @@
+Fiction,The Great Gatsby,F. Scott Fitzgerald,PrintedBook,180
+Science,Quantum Physics 101,Albert Einstein,EBook,4.5
+Fiction,To Kill a Mockingbird,Harper Lee,PrintedBook,281
+Fiction,1984,George Orwell,EBook,2.3
+Mystery,The Girl with the Dragon Tattoo,Stieg Larsson,PrintedBook,465
+Science,A Brief History of Time,Stephen Hawking,EBook,3.8
+Biography,Steve Jobs,Walter Isaacson,PrintedBook,656
+Fiction,The Catcher in the Rye,J.D. Salinger,EBook,1.9
+NonFiction,Sapiens,Yuval Noah Harari,PrintedBook,498
+Science,The Selfish Gene,Richard Dawkins,EBook,2.7
+Mystery,Gone Girl,Gillian Flynn,PrintedBook,422
+Fiction,The Hobbit,J.R.R. Tolkien,EBook,2.1
+NonFiction,Educated,Tara Westover,PrintedBook,334
+Science,Astrophysics for People in a Hurry,Neil deGrasse Tyson,EBook,1.5
+Biography,Becoming,Michelle Obama,PrintedBook,448
+Fiction,The Alchemist,Paulo Coelho,EBook,1.2
+Mystery,The Da Vinci Code,Dan Brown,PrintedBook,489
+NonFiction,The Power of Habit,Charles Duhigg,EBook,2.6
+Science,The Elegant Universe,Brian Greene,PrintedBook,464
+Biography,Long Walk to Freedom,Nelson Mandela,EBook,3.4
+Fiction,Pride and Prejudice,Jane Austen,PrintedBook,279
+Mystery,The Silent Patient,Alex Michaelides,EBook,1.8
